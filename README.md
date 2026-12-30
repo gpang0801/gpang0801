@@ -19,11 +19,3 @@
 소프트웨어학과 · 2022년 - 현재
 
 동아리와 학회: Google Developer Groups on Campus (GDGoC) Ajou, Core Member (2026.03 ~ 현재)
-
-## 자격증/수료증
-
-### Google AI Essentials
-
-Google · 발행일: 2026년 7월
-
-식별번호: [6KDVVDCX1KLD](https://www.coursera.org/account/accomplishments/specialization/6KDVVDCX1KLD)
