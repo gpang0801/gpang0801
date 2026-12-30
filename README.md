@@ -12,8 +12,6 @@
 
 카카오테크 부트캠프 / 2026.12.28 ~ 현재
 
-<img src="images/kakao-tech-bootcamp.png" alt="Kakao Tech Bootcamp" width="320">
-
 ## 학력
 
 ### Ajou University(아주대학교)
@@ -21,8 +19,6 @@
 소프트웨어학과 · 2022년 - 현재
 
 동아리와 학회: Google Developer Groups on Campus (GDGoC) Ajou, Core Member (2026.03 ~ 현재)
-
-<img src="images/gdgoc-ajou.png" alt="GDGoC Ajou - Core Member" width="200">
 
 ## 자격증/수료증
 
