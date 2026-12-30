@@ -1,8 +1,12 @@
 # 김지광
 
-**Ajou University(아주대학교) 학생**
+**AI 백엔드 개발자**
 
-대한민국 경기도 수원 · [LinkedIn](https://www.linkedin.com/in/%EC%A7%80%EA%B4%91-%EA%B9%80-678645453/)
+사용자의 요청을 실제 기능으로 구현하고, 평가와 검증으로 AI 서비스의 품질을 높입니다.
+
+AI 백엔드 개발과 LLM 평가 파이프라인 구축에 관심이 있으며, 이 분야에서 계속 성장하고 싶습니다.
+
+Ajou University(아주대학교) 학생 · 대한민국 경기도 수원 · [LinkedIn](https://www.linkedin.com/in/%EC%A7%80%EA%B4%91-%EA%B9%80-678645453/)
 
 ## 경력
 
