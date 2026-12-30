@@ -54,8 +54,8 @@
 
 ## 활동
 
-- GDGoC Ajou Core Member, 인하대 연합 해커톤 기획·운영 (2026.03 ~ 현재)
-- 개발 동아리 Hantor 임원진
+- GDGoC Ajou Core Member, 인하대 연합 해커톤 기획·운영
+- Hantor Core Member, Ajou Univ Software Society (2025.01 ~ 2025.12)
 - 코딩 교육 봉사 Sweat, 고등학생 파이썬·초등학생 AI 기초 교육 (2022.03 ~ 현재)
 - Google 융합 캡스톤 경진대회 참가, 생성형 AI 기반 서비스 기획·개발 (2025)
 - LG Aimers 7기 수료 (2025.07)
