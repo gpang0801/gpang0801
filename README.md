@@ -37,3 +37,7 @@
 취향에 맞춰 안동의 숨은 명소와 여행 코스를 추천하는 앱
 
 `VLM` `Qdrant` `TMAP API` · [App Store](https://apps.apple.com/kr/app/id6811626328)
+
+## 활동
+
+LG Aimers 7기 수료 (2025.07)
