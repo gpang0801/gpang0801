@@ -11,7 +11,6 @@ AI 백엔드 개발과 LLM 평가 파이프라인 구축에 관심이 있습니�
 
 - **Backend** : Python, FastAPI, Redis, Docker, PostgreSQL, Qdrant
 - **LLM** : Azure OpenAI, 구조화 출력, Tool Use, LLM-as-a-Judge, Langfuse
-- **Frontend** : React, React Native, TypeScript
 
 ## 💼 Experience
 
