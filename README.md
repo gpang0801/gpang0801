@@ -14,7 +14,7 @@ AI 백엔드 개발과 LLM 평가 파이프라인 구축에 관심이 있습니�
 
 ## 💼 Experience
 
-**Kakao Tech Bootcamp** · 교육생 (2026.12 ~ 현재)
+**Kakao Tech Bootcamp** · AI 실무개발 과정 교육생 (2026.12 ~ 현재)
 
 ## 🎓 Education & Activities
 
