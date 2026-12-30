@@ -1,30 +1,32 @@
-# 김지광
+# AI Backend Developer · LLM Evaluation
 
-**AI 백엔드 개발자**
+사용자의 요청을 실제 기능으로 구현하고, 평가와 검증으로 AI 서비스의 품질을 높입니다.<br>
+AI 백엔드 개발과 LLM 평가 파이프라인 구축에 관심이 있습니다.
 
-사용자의 요청을 실제 기능으로 구현하고, 평가와 검증으로 AI 서비스의 품질을 높입니다.
+## 👨🏻‍💻 Contact
 
-AI 백엔드 개발과 LLM 평가 파이프라인 구축에 관심이 있으며, 이 분야에서 계속 성장하고 싶습니다.
+[LinkedIn](https://www.linkedin.com/in/%EC%A7%80%EA%B4%91-%EA%B9%80-678645453/) · [Velog](https://velog.io/@gpang0801/posts)
 
-Ajou University(아주대학교) 학생 · 대한민국 경기도 수원 · [LinkedIn](https://www.linkedin.com/in/%EC%A7%80%EA%B4%91-%EA%B9%80-678645453/)
+## 🛠 Tech Stack
 
-## 경력
+- **Backend** : Python, FastAPI, Redis, Docker, PostgreSQL, Qdrant
+- **LLM** : Azure OpenAI, 구조화 출력, Tool Use, LLM-as-a-Judge, Langfuse
+- **Frontend** : React, React Native, TypeScript
 
-### 교육생 · Kakao Tech Bootcamp
+## 💼 Experience
 
-2026년 12월 - 현재
+**Kakao Tech Bootcamp** · 교육생 (2026.12 ~ 현재)
 
-카카오테크 부트캠프 / 2026.12.28 ~ 현재
+## 🎓 Education & Activities
 
-## 학력
+- **Ajou University.** Department of Software (Mar 2022 ~ Present)
+- **Google Developer Groups on Campus (GDGoC) Ajou.** Core Member (Mar 2026 ~ Present) · 인하대 연합 해커톤 기획·운영
+- **Hantor Core Member.** Ajou Univ Software Society (Sep 2025 ~ Present)
+- **Sweat.** 코딩 교육 봉사, 고등학생 파이썬·초등학생 AI 기초 교육 (Mar 2022 ~ Present)
+- **Google 융합 캡스톤 경진대회 참가.** 생성형 AI 기반 서비스 기획·개발 (2025)
+- **LG Aimers 7기 수료** (Jul 2025)
 
-### Ajou University(아주대학교)
-
-소프트웨어학과 · 2022년 - 현재
-
-동아리와 학회: Google Developer Groups on Campus (GDGoC) Ajou, Core Member (2026.03 ~ 현재)
-
-## 프로젝트
+## 🚀 Projects
 
 ### LittleTask
 
@@ -55,11 +57,3 @@ Ajou University(아주대학교) 학생 · 대한민국 경기도 수원 · [Lin
 `FastAPI` `GPT Vision` `Qdrant` `PostgreSQL` `TMAP API`
 
 [App Store](https://apps.apple.com/kr/app/id6811626328) · 블로그: [순위 불안정성 분석](https://velog.io/@gpang0801/%EA%B0%99%EC%9D%80-%EC%9E%85%EB%A0%A5-%EB%8B%A4%EB%A5%B8-%EC%B6%94%EC%B2%9C-LLM-%EA%B8%B0%EB%B0%98-%EC%97%AC%ED%96%89-%EC%BD%94%EC%8A%A4-%EC%B6%94%EC%B2%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-%EC%88%9C%EC%9C%84-%EB%B6%88%EC%95%88%EC%A0%95%EC%84%B1-%ED%8C%8C%ED%97%A4%EC%B9%98%EA%B8%B0), [분위기 태그 설계](https://velog.io/@gpang0801/vlm-%EA%B8%B0%EB%B0%98-semantic-tag-%EC%84%A4%EA%B3%84-75a6k4x8), [숨은 명소 점수 정의](https://velog.io/@gpang0801/google-map-%EB%A6%AC%EB%B7%B0-%EC%88%98-%EA%B8%B0%EB%B0%98-hidden-score-%EC%A0%95%EC%9D%98)
-
-## 활동
-
-- GDGoC Ajou Core Member, 인하대 연합 해커톤 기획·운영
-- Hantor Core Member, Ajou Univ Software Society (2025.09 ~ 현재)
-- 코딩 교육 봉사 Sweat, 고등학생 파이썬·초등학생 AI 기초 교육 (2022.03 ~ 현재)
-- Google 융합 캡스톤 경진대회 참가, 생성형 AI 기반 서비스 기획·개발 (2025)
-- LG Aimers 7기 수료 (2025.07)
