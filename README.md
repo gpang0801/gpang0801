@@ -19,3 +19,21 @@
 소프트웨어학과 · 2022년 - 현재
 
 동아리와 학회: Google Developer Groups on Campus (GDGoC) Ajou, Core Member (2026.03 ~ 현재)
+
+## 프로젝트
+
+### LittleTask
+
+2026.09 ~ 현재 · 7인 팀 · AI 서버 담당
+
+막연한 할 일을 미루기 유형에 맞춰 바로 시작할 수 있는 작은 단계로 나눠주는 앱
+
+`FastAPI` `Azure OpenAI` `Redis` `Langfuse` · [App Store](https://apps.apple.com/kr/app/id6770778950)
+
+### 동글
+
+2026.06 ~ 2026.09 · 4인 팀 · AI 파트 담당
+
+취향에 맞춰 안동의 숨은 명소와 여행 코스를 추천하는 앱
+
+`VLM` `Qdrant` `TMAP API` · [App Store](https://apps.apple.com/kr/app/id6811626328)
